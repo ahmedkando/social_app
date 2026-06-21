@@ -1,0 +1,1 @@
+{"version":3,"file":"request.interface.d.ts","sourceRoot":"","sources":["../../../src/common/interfaces/request.interface.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,KAAK,EAAE,MAAM,kBAAkB,CAAC;AACzC,OAAO,QAAQ,2BAA2B,CAAC;IAIvC,UAAU,OAAO;QACb,IAAI,EAAE,KAAK,CAAC;KACf;CAEJ"}
